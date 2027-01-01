@@ -4,6 +4,8 @@ A fast, local two-player version of **Spot It!**. Each player gets a card filled
 with emojis. The first player to find and tap the one emoji shared by both cards
 wins the round.
 
+[Play Spot It! online](https://brettburling.github.io/spotit/)
+
 The game runs entirely in the browser and has no build step, server, or external
 dependencies.
 
